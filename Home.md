@@ -93,6 +93,8 @@ Will be populated once project moves along further!
 ### Built With
 
 * [![Python][Python]][Python-url]
+* [![OpenCV][OpenCV]][opencv-url]
+* [![Numpy][Numpy]][numpy-url]
 * [![Visual-Studio-Code][Visual-Studio-Code]][Visual-Studio-Code-url]
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
@@ -235,3 +237,7 @@ Project Link: [https://github.com/JDatPNW/TeamBappiTeam](https://github.com/JDat
 [Python-url]: https://www.python.org/
 [Visual-Studio-Code]: https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white
 [Visual-Studio-Code-url]: https://code.visualstudio.com/
+[OpenCV]: https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white
+[NumPy]: https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white
+[numpy-url]: https://numpy.org/
+[opencv-url]: https://opencv.org/
