@@ -29,7 +29,7 @@
 <br />
 <div align="center">
   <a href="https://github.com/JDatPNW/TeamBappiTeam">
-    <img src="https://github.com/JDatPNW/TeamBappiTeam/images/logo.png" alt="Logo" width="80" height="80">
+    <img src="https://github.com/JDatPNW/TeamBappiTeam/blob/main/images/logo.png" alt="Logo" width="80" height="80">
   </a>
 
 <h3 align="center">TeamBappiTeam</h3>
@@ -230,7 +230,7 @@ Project Link: [https://github.com/JDatPNW/TeamBappiTeam](https://github.com/JDat
 [issues-url]: https://github.com/JDatPNW/TeamBappiTeam/issues
 [license-shield]: https://img.shields.io/github/license/JDatPNW/TeamBappiTeam.svg?style=for-the-badge
 [license-url]: https://github.com/JDatPNW/TeamBappiTeam/blob/master/LICENSE.md
-[product-screenshot]: https://github.com/JDatPNW/TeamBappiTeam/images/screenshot.png
+[product-screenshot]: https://github.com/JDatPNW/TeamBappiTeam/blob/main/images/screenshot.png
 [Python]: https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54
 [Python-url]: https://www.python.org/
 [Visual-Studio-Code]: https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white
