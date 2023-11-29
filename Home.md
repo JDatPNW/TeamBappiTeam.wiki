@@ -147,7 +147,7 @@ Versions with which the code was written, run and tested:
 | Software      	| Version 	|
 |---------------	|---------	|
 | Python        	| 3.11.5  	|
-| Anaconda      	| 3.11.5  	|
+| Anaconda      	| 23.7.2  	|
 | pip           	| 23.2.1  	|
 | Tkinter       	| 8.6.12  	|
 | Customtkinter 	| 5.2.1   	|
