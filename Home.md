@@ -117,6 +117,28 @@ Python libraries that are needed to run the code
   ```sh
   pip install Pillow
   ```
+* Numpy
+  ```sh
+  pip install numpy
+  ```
+* tqdm
+  ```sh
+  pip install tqdm
+  ```
+* OpenCV
+  ```sh
+  pip install opencv-python
+  ```
+* VidGear
+  ```sh
+  pip install vidgear
+  ```
+* Requests
+  ```sh
+  pip install requests
+  ```
+
+
 
 ### Versions
 
@@ -130,6 +152,11 @@ Versions with which the code was written, run and tested:
 | Tkinter       	| 8.6.12  	|
 | Customtkinter 	| 5.2.1   	|
 | Pillow        	| 10.0.0  	|
+| Numpy         	| 1.26.2  	|
+| tqdm          	| 4.66.1  	|
+| OpenCV        	| 4.8.1.78  	|
+| VidGear               | 0.3.0  	|
+| Requests              | 2.31.0  	|
 
 
 ### Installation
